@@ -1,26 +1,22 @@
 class Solution {
     public int minMoves(int[] nums) {
 
-        int minMoves = 0;
         int max = nums[0];
+        int moves = 0;
 
-        for (int i = 0; i < nums.length; i++) {
-            if (nums[i] > max) {
-                max = nums[i];
+        // Find the maximum number
+        for (int num : nums) {
+            if (num > max) {
+                max = num;
             }
         }
 
-        for (int i = 0; i < nums.length; i++) {
-
-            while (nums[i] < max) {
-                nums[i] += 1;
-                minMoves++;
-            }
-
+        // Calculate total moves
+        for (int num : nums) {
+            moves += max - num;
         }
 
-        return minMoves;
-
-        
+        return moves;
     }
+        
 }
