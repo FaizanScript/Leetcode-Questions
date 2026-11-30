@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3668-restore-finishing-order) |
 | [3701-compute-alternating-sum](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3701-compute-alternating-sum) |
+| [3731-find-missing-elements](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3925-concatenate-array-with-reverse) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/FaizanScript/Leetcode-Questions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3668-restore-finishing-order) |
+| [3731-find-missing-elements](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2974-minimum-number-game](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3024-type-of-triangle) |
 | [3467-transform-array-by-parity](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3467-transform-array-by-parity) |
+| [3731-find-missing-elements](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 ## Counting Sort
 |  |
 | ------- |
