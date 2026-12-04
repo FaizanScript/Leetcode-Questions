@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3838-weighted-word-mapping](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3925-concatenate-array-with-reverse](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3925-concatenate-array-with-reverse) |
 ## Simulation
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2974-minimum-number-game](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2974-minimum-number-game) |
 | [3701-compute-alternating-sum](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3701-compute-alternating-sum) |
+| [3838-weighted-word-mapping](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3925-concatenate-array-with-reverse) |
 ## Prefix Sum
 |  |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2942-find-words-containing-character](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3019-number-of-changing-keys) |
+| [3838-weighted-word-mapping](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
 ## Two Pointers
 |  |
 | ------- |
