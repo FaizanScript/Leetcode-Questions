@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3019-number-of-changing-keys) |
 | [3838-weighted-word-mapping](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Two Pointers
 |  |
 | ------- |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/FaizanScript/Leetcode-Questions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/FaizanScript/Leetcode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
